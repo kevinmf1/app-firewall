@@ -130,7 +130,7 @@ fun HomeScreen(
             TopAppBar(
                 title = {
                     Text(
-                        "app firewall",
+                        "App Firewall",
                         fontWeight = FontWeight.SemiBold
                     )
                 },
