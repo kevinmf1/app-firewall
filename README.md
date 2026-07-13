@@ -2,6 +2,14 @@
 
 `app firewall` is a no-root Android firewall built on Android's local VPN API. It lets users block internet access per app, either completely or by matching DNS queries against configurable domain blocklists.
 
+## Preview
+
+| Page | Light Mode | Dark Mode |
+|------|------------|-----------|
+| Home | <img src="image/homepage.png" alt="app firewall home screen in light mode" width="240"> | <img src="image/homepage-dark.png" alt="app firewall home screen in dark mode" width="240"> |
+| Blocking | <img src="image/blocking-page.png" alt="app firewall blocking page in light mode" width="240"> | <img src="image/blocking-page-dark.png" alt="app firewall blocking page in dark mode" width="240"> |
+| Settings | <img src="image/settings.png" alt="app firewall settings screen in light mode" width="240"> | <img src="image/settings-dark.png" alt="app firewall settings screen in dark mode" width="240"> |
+
 ## Features
 
 - Per-app traffic control from the installed apps list
