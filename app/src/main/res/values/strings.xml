@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">app firewall</string>
+    <string name="shortcut_start_label">Start Blocker</string>
+    <string name="shortcut_start_long_label">Start app firewall</string>
+    <string name="shortcut_stop_label">Stop Blocker</string>
+    <string name="shortcut_stop_long_label">Stop app firewall</string>
+</resources>
